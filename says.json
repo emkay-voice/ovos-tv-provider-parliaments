@@ -1,0 +1,128 @@
+{
+ "en-US": {
+  "oireachtas": "irish parliament",
+  "tweede-kamer": "dutch parliament",
+  "senato": "italian senate",
+  "canal-parlamento": "spanish parliament",
+  "nz-parliament": "new zealand parliament",
+  "camara": "brazilian parliament",
+  "senado-chile": "chilean senate"
+ },
+ "da-DK": {
+  "oireachtas": "irlands parlament",
+  "tweede-kamer": "hollands parlament",
+  "senato": "italiens senat",
+  "canal-parlamento": "spaniens parlament",
+  "nz-parliament": "new zealands parlament",
+  "camara": "brasiliens parlament",
+  "senado-chile": "chiles senat"
+ },
+ "de-DE": {
+  "oireachtas": "irisches parlament",
+  "tweede-kamer": "niederländisches parlament",
+  "senato": "italienischer senat",
+  "canal-parlamento": "spanisches parlament",
+  "nz-parliament": "neuseeländisches parlament",
+  "camara": "brasilianisches parlament",
+  "senado-chile": "chilenischer senat"
+ },
+ "fr-FR": {
+  "oireachtas": "parlement irlandais",
+  "tweede-kamer": "parlement néerlandais",
+  "senato": "sénat italien",
+  "canal-parlamento": "parlement espagnol",
+  "nz-parliament": "parlement néo-zélandais",
+  "camara": "parlement brésilien",
+  "senado-chile": "sénat chilien"
+ },
+ "it-IT": {
+  "oireachtas": "parlamento irlandese",
+  "tweede-kamer": "parlamento olandese",
+  "senato": "senato italiano",
+  "canal-parlamento": "parlamento spagnolo",
+  "nz-parliament": "parlamento neozelandese",
+  "camara": "parlamento brasiliano",
+  "senado-chile": "senato cileno"
+ },
+ "es-ES": {
+  "oireachtas": "parlamento irlandés",
+  "tweede-kamer": "parlamento neerlandés",
+  "senato": "senado italiano",
+  "canal-parlamento": "congreso de los diputados",
+  "nz-parliament": "parlamento neozelandés",
+  "camara": "parlamento brasileño",
+  "senado-chile": "senado chileno"
+ },
+ "gl-ES": {
+  "oireachtas": "parlamento irlandés",
+  "tweede-kamer": "parlamento neerlandés",
+  "senato": "senado italiano",
+  "canal-parlamento": "congreso dos deputados",
+  "nz-parliament": "parlamento neozelandés",
+  "camara": "parlamento brasileiro",
+  "senado-chile": "senado chileno"
+ },
+ "ca-ES": {
+  "oireachtas": "parlament irlandès",
+  "tweede-kamer": "parlament neerlandès",
+  "senato": "senat italià",
+  "canal-parlamento": "congrés dels diputats",
+  "nz-parliament": "parlament neozelandès",
+  "camara": "parlament brasiler",
+  "senado-chile": "senat xilè"
+ },
+ "eu-ES": {
+  "oireachtas": "irlandako parlamentua",
+  "tweede-kamer": "herbehereetako parlamentua",
+  "senato": "italiako senatua",
+  "canal-parlamento": "espainiako parlamentua",
+  "nz-parliament": "zeelanda berriko parlamentua",
+  "camara": "brasilgo parlamentua",
+  "senado-chile": "txileko senatua"
+ },
+ "pt-PT": {
+  "oireachtas": "parlamento irlandês",
+  "tweede-kamer": "parlamento neerlandês",
+  "senato": "senado italiano",
+  "canal-parlamento": "parlamento espanhol",
+  "nz-parliament": "parlamento neozelandês",
+  "camara": "parlamento brasileiro",
+  "senado-chile": "senado chileno"
+ },
+ "pt-BR": {
+  "oireachtas": "parlamento irlandês",
+  "tweede-kamer": "parlamento holandês",
+  "senato": "senado italiano",
+  "canal-parlamento": "parlamento espanhol",
+  "nz-parliament": "parlamento neozelandês",
+  "camara": "câmara dos deputados",
+  "senado-chile": "senado chileno"
+ },
+ "nl-NL": {
+  "oireachtas": "ierse parlement",
+  "tweede-kamer": "nederlandse parlement",
+  "senato": "italiaanse senaat",
+  "canal-parlamento": "spaanse parlement",
+  "nz-parliament": "nieuw-zeelandse parlement",
+  "camara": "braziliaanse parlement",
+  "senado-chile": "chileense senaat"
+ },
+ "sv-SE": {
+  "oireachtas": "irlands parlament",
+  "tweede-kamer": "nederländernas parlament",
+  "senato": "italiens senat",
+  "canal-parlamento": "spaniens parlament",
+  "nz-parliament": "nya zeelands parlament",
+  "camara": "brasiliens parlament",
+  "senado-chile": "chiles senat"
+ },
+ "nb-NO": {
+  "oireachtas": "irlands parlament",
+  "tweede-kamer": "nederlands parlament",
+  "senato": "italias senat",
+  "canal-parlamento": "spanias parlament",
+  "nz-parliament": "new zealands parlament",
+  "camara": "brasils parlament",
+  "senado-chile": "chiles senat"
+ }
+}

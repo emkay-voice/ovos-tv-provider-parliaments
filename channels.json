@@ -1,0 +1,116 @@
+[
+ {
+  "id": "oireachtas",
+  "name": "Oireachtas TV",
+  "country": "IE",
+  "sender": "Houses of the Oireachtas",
+  "names": [
+   "oireachtas tv",
+   "oireachtas"
+  ],
+  "url": "https://oirtv.oireachtas.ie/hls.m3u8",
+  "site": "https://www.oireachtas.ie/en/oireachtas-tv/",
+  "terms": "https://www.oireachtas.ie/en/open-data/license-2/",
+  "why": "Reproduced under the Oireachtas (Public Sector Information - Broadcast Proceedings) Licence",
+  "listed": "Oireachtas TV"
+ },
+ {
+  "id": "tweede-kamer",
+  "name": "Tweede Kamer",
+  "country": "NL",
+  "sender": "Tweede Kamer der Staten-Generaal",
+  "names": [
+   "tweede kamer",
+   "plenaire zaal"
+  ],
+  "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/plenairezaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+  "site": "https://www.tweedekamer.nl",
+  "terms": "https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf",
+  "why": "The Tweede Kamer offers its pictures free to all for journalism, free expression, teaching and research, with the source named"
+ },
+ {
+  "id": "tweede-kamer-events",
+  "name": "Tweede Kamer Actualiteiten",
+  "country": "NL",
+  "sender": "Tweede Kamer der Staten-Generaal",
+  "names": [
+   "tweede kamer actualiteiten",
+   "actualiteitenkanaal"
+  ],
+  "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/evenementenkanaal/index.m3u8?hd=1&keyframes=1&subtitles=live",
+  "site": "https://www.tweedekamer.nl",
+  "terms": "https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf",
+  "why": "The Tweede Kamer offers its pictures free to all for journalism, free expression, teaching and research, with the source named"
+ },
+ {
+  "id": "senato",
+  "name": "Senato TV",
+  "country": "IT",
+  "sender": "Senato della Repubblica",
+  "names": [
+   "senato tv",
+   "senato della repubblica"
+  ],
+  "url": "https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8",
+  "site": "https://webtv.senato.it",
+  "terms": "https://www.senato.it/guida-al-sito/avviso-legale",
+  "why": "The Senate allows what is on its site to be used under Creative Commons BY, unchanged and with the source named",
+  "listed": "Senato TV"
+ },
+ {
+  "id": "canal-parlamento",
+  "name": "Canal Parlamento",
+  "country": "ES",
+  "sender": "Congreso de los Diputados",
+  "names": [
+   "canal parlamento",
+   "canal del parlamento"
+  ],
+  "url": "https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8",
+  "site": "https://www.congreso.es",
+  "terms": "https://www.congreso.es/en/cem/aviso-legal",
+  "why": "The Congress allows what is on its site to be re-used, unchanged and with the source named"
+ },
+ {
+  "id": "nz-parliament",
+  "name": "Parliament TV",
+  "country": "NZ",
+  "sender": "New Zealand Parliament",
+  "names": [
+   "parliament tv"
+  ],
+  "url": "https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8",
+  "site": "https://www.parliament.nz",
+  "terms": "https://www.parliament.nz/en/pb/parliamentary-rules/standing-orders-2020-by-chapter/appendix-d-coverage-of-proceedings",
+  "why": "Parliament makes its coverage available on the conditions in its Standing Orders, appendix D",
+  "listed": "Parliament TV"
+ },
+ {
+  "id": "camara",
+  "name": "TV Câmara",
+  "country": "BR",
+  "sender": "Câmara dos Deputados",
+  "names": [
+   "tv câmara",
+   "tv camara"
+  ],
+  "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+  "site": "https://www.camara.leg.br/tv",
+  "terms": "https://www.camara.leg.br/tv/termos-de-uso/",
+  "why": "Legislative broadcasts are Creative Commons BY 4.0, and the rest may be shown whole and unchanged; its mark stays on"
+ },
+ {
+  "id": "senado-chile",
+  "name": "TV Senado",
+  "country": "CL",
+  "sender": "Senado de la República de Chile",
+  "names": [
+   "tv senado",
+   "tv senado chile"
+  ],
+  "url": "https://janus-tv-ply.senado.cl/playlist/playlist.m3u8",
+  "site": "https://tv.senado.cl",
+  "terms": "https://tv.senado.cl/tvsenado/uso-de-los-registros-audiovisuales-de-las-sesiones/2019-04-23/145409.html",
+  "why": "The Senate allows its recordings to be reproduced, unaltered and not for mockery, propaganda or advertising"
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "skill_id": "ovos-tv-provider-parliaments.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-tv-provider-parliaments",
+ "package_name": "ovos-tv-provider-parliaments",
+ "pip_spec": "ovos-tv-provider-parliaments",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Parlamente",
+ "description": "Die Parlamente von Irland, den Niederlanden, Italien, Spanien, Neuseeland, Brasilien und Chile, live.",
+ "examples": [
+  "spiele Oireachtas TV"
+ ],
+ "tags": [
+  "emkay",
+  "television",
+  "tv guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-parliaments/main/icon.png"
+}
