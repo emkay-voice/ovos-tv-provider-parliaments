@@ -6,9 +6,9 @@ LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
 
 def test_the_channels():
     channels = ParliamentsProvider().channels("da-DK", "DK")
-    assert len(channels) == 8 and not any(fits(c) for c in channels)
-    assert "irlands parlament" in channels[0].says and channels[0].listing == ("IE", "Oireachtas TV")
-    assert ParliamentsProvider().channels("xx-XX", "DK")[0].says[-1] == "irish parliament"
+    assert len(channels) == 9 and not any(fits(c) for c in channels)
+    assert "irlands parlament" in channels[1].says and channels[1].listing == ("IE", "Oireachtas TV")
+    assert ParliamentsProvider().channels("xx-XX", "DK")[0].says[-1] == "danish parliament"
 
 
 def test_ones_own_country_is_first():

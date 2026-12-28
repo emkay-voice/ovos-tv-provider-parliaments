@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Parliaments",
- "description": "The parliaments of Ireland, the Netherlands, Italy, Spain, New Zealand, Brazil and Chile, live.",
+ "description": "The parliaments of Denmark, Ireland, the Netherlands, Italy, Spain, New Zealand, Brazil and Chile, live.",
  "examples": [
   "play Oireachtas TV"
  ],

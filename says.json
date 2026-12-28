@@ -1,5 +1,6 @@
 {
  "en-US": {
+  "folketinget": "danish parliament",
   "oireachtas": "irish parliament",
   "tweede-kamer": "dutch parliament",
   "senato": "italian senate",
@@ -9,6 +10,7 @@
   "senado-chile": "chilean senate"
  },
  "da-DK": {
+  "folketinget": "det danske parlament",
   "oireachtas": "irlands parlament",
   "tweede-kamer": "hollands parlament",
   "senato": "italiens senat",
@@ -18,6 +20,7 @@
   "senado-chile": "chiles senat"
  },
  "de-DE": {
+  "folketinget": "dänisches parlament",
   "oireachtas": "irisches parlament",
   "tweede-kamer": "niederländisches parlament",
   "senato": "italienischer senat",
@@ -27,6 +30,7 @@
   "senado-chile": "chilenischer senat"
  },
  "fr-FR": {
+  "folketinget": "parlement danois",
   "oireachtas": "parlement irlandais",
   "tweede-kamer": "parlement néerlandais",
   "senato": "sénat italien",
@@ -36,6 +40,7 @@
   "senado-chile": "sénat chilien"
  },
  "it-IT": {
+  "folketinget": "parlamento danese",
   "oireachtas": "parlamento irlandese",
   "tweede-kamer": "parlamento olandese",
   "senato": "senato italiano",
@@ -45,6 +50,7 @@
   "senado-chile": "senato cileno"
  },
  "es-ES": {
+  "folketinget": "parlamento danés",
   "oireachtas": "parlamento irlandés",
   "tweede-kamer": "parlamento neerlandés",
   "senato": "senado italiano",
@@ -54,6 +60,7 @@
   "senado-chile": "senado chileno"
  },
  "gl-ES": {
+  "folketinget": "parlamento dinamarqués",
   "oireachtas": "parlamento irlandés",
   "tweede-kamer": "parlamento neerlandés",
   "senato": "senado italiano",
@@ -63,6 +70,7 @@
   "senado-chile": "senado chileno"
  },
  "ca-ES": {
+  "folketinget": "parlament danès",
   "oireachtas": "parlament irlandès",
   "tweede-kamer": "parlament neerlandès",
   "senato": "senat italià",
@@ -72,6 +80,7 @@
   "senado-chile": "senat xilè"
  },
  "eu-ES": {
+  "folketinget": "danimarkako parlamentua",
   "oireachtas": "irlandako parlamentua",
   "tweede-kamer": "herbehereetako parlamentua",
   "senato": "italiako senatua",
@@ -81,6 +90,7 @@
   "senado-chile": "txileko senatua"
  },
  "pt-PT": {
+  "folketinget": "parlamento dinamarquês",
   "oireachtas": "parlamento irlandês",
   "tweede-kamer": "parlamento neerlandês",
   "senato": "senado italiano",
@@ -90,6 +100,7 @@
   "senado-chile": "senado chileno"
  },
  "pt-BR": {
+  "folketinget": "parlamento da dinamarca",
   "oireachtas": "parlamento irlandês",
   "tweede-kamer": "parlamento holandês",
   "senato": "senado italiano",
@@ -99,6 +110,7 @@
   "senado-chile": "senado chileno"
  },
  "nl-NL": {
+  "folketinget": "deense parlement",
   "oireachtas": "ierse parlement",
   "tweede-kamer": "nederlandse parlement",
   "senato": "italiaanse senaat",
@@ -108,6 +120,7 @@
   "senado-chile": "chileense senaat"
  },
  "sv-SE": {
+  "folketinget": "danmarks parlament",
   "oireachtas": "irlands parlament",
   "tweede-kamer": "nederländernas parlament",
   "senato": "italiens senat",
@@ -117,6 +130,7 @@
   "senado-chile": "chiles senat"
  },
  "nb-NO": {
+  "folketinget": "danmarks parlament",
   "oireachtas": "irlands parlament",
   "tweede-kamer": "nederlands parlament",
   "senato": "italias senat",

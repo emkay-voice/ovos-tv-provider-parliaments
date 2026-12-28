@@ -1,6 +1,6 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-parliaments/main/icon.png' card_color='#0D3B66' width='50' height='50' style='vertical-align:bottom'/> Parliaments' television
 
-Eight channels from seven parliaments, live: Ireland, the Netherlands, Italy, Spain, New Zealand, Brazil and Chile. Your own country's comes first. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that shows web pages.
+Nine channels from eight parliaments, live: Denmark, Ireland, the Netherlands, Italy, Spain, New Zealand, Brazil and Chile. Your own country's comes first. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that shows web pages.
 
 "Play …" works with [ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv) alone.
 [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv) adds the rest of a television: "show …", "next channel", what is on, and other rooms.
@@ -10,7 +10,7 @@ This is an alpha. It is not made or approved by any parliament.
 ## Examples
 
 - "Play Oireachtas TV", "play the Irish parliament"
-- "Spil Irlands parlament", "vis Tweede Kamer"
+- "Spil Irlands parlament", "vis Folketinget"
 - "What is on Oireachtas TV?"
 
 ## You turn it on yourself
@@ -22,6 +22,7 @@ Each parliament says itself on what conditions its pictures may be used. This is
 
 | Channel | In short | Its own words |
 |---|---|---|
+| Folketinget, Denmark | its television may be used, unchanged and not built upon. For sharing it offers a code for its own player; that is for one meeting at a time, so this plays the channel's own stream instead, which the terms we have seen don't mention | [Tv fra Folketinget](https://www.ft.dk/da/aktuelt/tv-fra-folketinget/tv_kanalen_folketinget) |
 | Oireachtas TV, Ireland | a licence of its own, embedding included: name the source and the licence; not for advertising, satire or light entertainment. It doesn't mention the live channel by name | [Licence](https://www.oireachtas.ie/en/open-data/license-2/) |
 | Tweede Kamer, the Netherlands (the chamber and the events channel) | free for media and others, for journalism, free expression, teaching and research; the source named; not for advertising or entertainment, and not kept | [Licentievoorwaarden (PDF)](https://www.tweedekamer.nl/sites/default/files/atoms/files/licentievoorwaarden_audiovisueel_materiaal_tweede_kamer.pdf) |
 | Senato TV, Italy | Creative Commons BY, unchanged, the source named | [Avviso legale](https://www.senato.it/guida-al-sito/avviso-legale) |

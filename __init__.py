@@ -16,7 +16,7 @@
 
 Every parliament here says itself that its pictures may be used, on conditions of its own (channels.json has the page, README.md
 says what we read there). Off until the user has read it (`terms`). The user's own country comes first. What is on comes from the
-television's guide, for the four it knows.
+television's guide, for those it knows.
 """
 import json
 from pathlib import Path

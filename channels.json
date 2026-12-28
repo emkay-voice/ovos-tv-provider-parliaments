@@ -1,5 +1,20 @@
 [
  {
+  "id": "folketinget",
+  "name": "Folketinget",
+  "country": "DK",
+  "sender": "Folketinget",
+  "names": [
+   "folketinget",
+   "folketingets tv",
+   "tv fra folketinget"
+  ],
+  "url": "https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8",
+  "site": "https://www.ft.dk/da/aktuelt/tv-fra-folketinget/tv_kanalen_folketinget",
+  "terms": "https://www.ft.dk/da/aktuelt/tv-fra-folketinget/tv_kanalen_folketinget",
+  "why": "Folketinget lets its television be used, unchanged; the user has read what it says and judges it"
+ },
+ {
   "id": "oireachtas",
   "name": "Oireachtas TV",
   "country": "IE",
