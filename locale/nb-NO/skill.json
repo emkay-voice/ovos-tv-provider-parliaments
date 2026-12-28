@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Parlamenter",
- "description": "Parlamentene i Danmark, Irland, Nederland, Italia, Spania, New Zealand, Brasil og Chile, direkte.",
+ "description": "Parlamenters eget fjernsyn fra hele verden, direkte.",
  "examples": [
   "spill Oireachtas TV"
  ],

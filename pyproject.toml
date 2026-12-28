@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-tv-provider-parliaments"
-version = "0.1.0a2"
-description = "Eight parliaments' own television, live, for ovos-media-provider-tv. Off until you have read their terms and turn it on."
+version = "0.1.0a5"
+description = "Parliaments' own television from twelve countries, live, for ovos-media-provider-tv. Off until you have read their terms and turn it on."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
