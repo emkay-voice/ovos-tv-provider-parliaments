@@ -47,7 +47,7 @@ these, and want it otherwise? [Say so](https://github.com/emkay-voice/ovos-tv-pr
 
 ## What is on
 
-The television's own guide has something for Ireland, Italy, Portugal and New Zealand. For the others it can't say what is on. Between the
+The television's own guide has something for Denmark (with ovos-skill-tv 0.1.0a19 or newer), Ireland, Italy, Portugal and New Zealand. For the others it can't say what is on. Between the
 meetings some send other programmes, and some, like the Dutch and the Irish chambers, only a sign that says there is no meeting.
 
 ## Without the control panel

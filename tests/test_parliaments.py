@@ -7,6 +7,7 @@ LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
 def test_the_channels():
     channels = ParliamentsProvider().channels("da-DK", "DK")
     assert len(channels) == 17 and not any(fits(c) for c in channels)
+    assert channels[0].name == "Folketinget" and channels[0].listing == ("DK", "Folketinget")
     assert "irlands parlament" in channels[1].says and channels[1].listing == ("IE", "Oireachtas TV")
     assert ParliamentsProvider().channels("xx-XX", "DK")[0].says[-1] == "danish parliament"
 
