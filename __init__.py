@@ -14,8 +14,8 @@
 
 """Parliaments' own television for ovos-media-provider-tv, live, each from its own server and unchanged.
 
-Every parliament here says itself that its pictures may be used, on conditions of its own (channels.json has the page, README.md
-says what we read there). Off until the user has read it (`terms`). The user's own country comes first. What is on comes from the
+Most of them say themselves on what conditions their pictures may be used (channels.json has the page, README.md says what we read
+there, and for whom we found none). Off until the user has read it (`terms`). The user's own country comes first. What is on comes from the
 television's guide, for those it knows.
 """
 import json

@@ -7,7 +7,11 @@
   "canal-parlamento": "spanish parliament",
   "nz-parliament": "new zealand parliament",
   "camara": "brazilian parliament",
-  "senado-chile": "chilean senate"
+  "senado-chile": "chilean senate",
+  "artv": "portuguese parliament",
+  "riigikogu": "estonian parliament",
+  "canal-del-congreso": "mexican congress",
+  "tv-legislativa": "ecuadorian parliament"
  },
  "da-DK": {
   "folketinget": "det danske parlament",
@@ -17,7 +21,11 @@
   "canal-parlamento": "spaniens parlament",
   "nz-parliament": "new zealands parlament",
   "camara": "brasiliens parlament",
-  "senado-chile": "chiles senat"
+  "senado-chile": "chiles senat",
+  "artv": "portugals parlament",
+  "riigikogu": "estlands parlament",
+  "canal-del-congreso": "mexicos kongres",
+  "tv-legislativa": "ecuadors parlament"
  },
  "de-DE": {
   "folketinget": "dänisches parlament",
@@ -27,7 +35,11 @@
   "canal-parlamento": "spanisches parlament",
   "nz-parliament": "neuseeländisches parlament",
   "camara": "brasilianisches parlament",
-  "senado-chile": "chilenischer senat"
+  "senado-chile": "chilenischer senat",
+  "artv": "portugiesisches parlament",
+  "riigikogu": "estnisches parlament",
+  "canal-del-congreso": "mexikanischer kongress",
+  "tv-legislativa": "ecuadorianisches parlament"
  },
  "fr-FR": {
   "folketinget": "parlement danois",
@@ -37,7 +49,11 @@
   "canal-parlamento": "parlement espagnol",
   "nz-parliament": "parlement néo-zélandais",
   "camara": "parlement brésilien",
-  "senado-chile": "sénat chilien"
+  "senado-chile": "sénat chilien",
+  "artv": "parlement portugais",
+  "riigikogu": "parlement estonien",
+  "canal-del-congreso": "congrès mexicain",
+  "tv-legislativa": "parlement équatorien"
  },
  "it-IT": {
   "folketinget": "parlamento danese",
@@ -47,7 +63,11 @@
   "canal-parlamento": "parlamento spagnolo",
   "nz-parliament": "parlamento neozelandese",
   "camara": "parlamento brasiliano",
-  "senado-chile": "senato cileno"
+  "senado-chile": "senato cileno",
+  "artv": "parlamento portoghese",
+  "riigikogu": "parlamento estone",
+  "canal-del-congreso": "congresso messicano",
+  "tv-legislativa": "parlamento ecuadoriano"
  },
  "es-ES": {
   "folketinget": "parlamento danés",
@@ -57,7 +77,11 @@
   "canal-parlamento": "congreso de los diputados",
   "nz-parliament": "parlamento neozelandés",
   "camara": "parlamento brasileño",
-  "senado-chile": "senado chileno"
+  "senado-chile": "senado chileno",
+  "artv": "parlamento portugués",
+  "riigikogu": "parlamento estonio",
+  "canal-del-congreso": "congreso mexicano",
+  "tv-legislativa": "parlamento ecuatoriano"
  },
  "gl-ES": {
   "folketinget": "parlamento dinamarqués",
@@ -67,7 +91,11 @@
   "canal-parlamento": "congreso dos deputados",
   "nz-parliament": "parlamento neozelandés",
   "camara": "parlamento brasileiro",
-  "senado-chile": "senado chileno"
+  "senado-chile": "senado chileno",
+  "artv": "parlamento portugués",
+  "riigikogu": "parlamento estoniano",
+  "canal-del-congreso": "congreso mexicano",
+  "tv-legislativa": "parlamento ecuatoriano"
  },
  "ca-ES": {
   "folketinget": "parlament danès",
@@ -77,7 +105,11 @@
   "canal-parlamento": "congrés dels diputats",
   "nz-parliament": "parlament neozelandès",
   "camara": "parlament brasiler",
-  "senado-chile": "senat xilè"
+  "senado-chile": "senat xilè",
+  "artv": "parlament portuguès",
+  "riigikogu": "parlament estonià",
+  "canal-del-congreso": "congrés mexicà",
+  "tv-legislativa": "parlament equatorià"
  },
  "eu-ES": {
   "folketinget": "danimarkako parlamentua",
@@ -87,7 +119,11 @@
   "canal-parlamento": "espainiako parlamentua",
   "nz-parliament": "zeelanda berriko parlamentua",
   "camara": "brasilgo parlamentua",
-  "senado-chile": "txileko senatua"
+  "senado-chile": "txileko senatua",
+  "artv": "portugalgo parlamentua",
+  "riigikogu": "estoniako parlamentua",
+  "canal-del-congreso": "mexikoko kongresua",
+  "tv-legislativa": "ekuadorreko parlamentua"
  },
  "pt-PT": {
   "folketinget": "parlamento dinamarquês",
@@ -97,7 +133,11 @@
   "canal-parlamento": "parlamento espanhol",
   "nz-parliament": "parlamento neozelandês",
   "camara": "parlamento brasileiro",
-  "senado-chile": "senado chileno"
+  "senado-chile": "senado chileno",
+  "artv": "parlamento português",
+  "riigikogu": "parlamento estónio",
+  "canal-del-congreso": "congresso mexicano",
+  "tv-legislativa": "parlamento equatoriano"
  },
  "pt-BR": {
   "folketinget": "parlamento da dinamarca",
@@ -107,7 +147,11 @@
   "canal-parlamento": "parlamento espanhol",
   "nz-parliament": "parlamento neozelandês",
   "camara": "câmara dos deputados",
-  "senado-chile": "senado chileno"
+  "senado-chile": "senado chileno",
+  "artv": "parlamento português",
+  "riigikogu": "parlamento estoniano",
+  "canal-del-congreso": "congresso mexicano",
+  "tv-legislativa": "parlamento equatoriano"
  },
  "nl-NL": {
   "folketinget": "deense parlement",
@@ -117,7 +161,11 @@
   "canal-parlamento": "spaanse parlement",
   "nz-parliament": "nieuw-zeelandse parlement",
   "camara": "braziliaanse parlement",
-  "senado-chile": "chileense senaat"
+  "senado-chile": "chileense senaat",
+  "artv": "portugese parlement",
+  "riigikogu": "estse parlement",
+  "canal-del-congreso": "mexicaanse congres",
+  "tv-legislativa": "ecuadoraanse parlement"
  },
  "sv-SE": {
   "folketinget": "danmarks parlament",
@@ -127,7 +175,11 @@
   "canal-parlamento": "spaniens parlament",
   "nz-parliament": "nya zeelands parlament",
   "camara": "brasiliens parlament",
-  "senado-chile": "chiles senat"
+  "senado-chile": "chiles senat",
+  "artv": "portugals parlament",
+  "riigikogu": "estlands parlament",
+  "canal-del-congreso": "mexikos kongress",
+  "tv-legislativa": "ecuadors parlament"
  },
  "nb-NO": {
   "folketinget": "danmarks parlament",
@@ -137,6 +189,10 @@
   "canal-parlamento": "spanias parlament",
   "nz-parliament": "new zealands parlament",
   "camara": "brasils parlament",
-  "senado-chile": "chiles senat"
+  "senado-chile": "chiles senat",
+  "artv": "portugals parlament",
+  "riigikogu": "estlands parlament",
+  "canal-del-congreso": "mexicos kongress",
+  "tv-legislativa": "ecuadors parlament"
  }
 }

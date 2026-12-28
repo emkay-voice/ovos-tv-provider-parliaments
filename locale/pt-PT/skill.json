@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Parlamentos",
- "description": "Os parlamentos da Dinamarca, Irlanda, Países Baixos, Itália, Espanha, Nova Zelândia, Brasil e Chile, em direto.",
+ "description": "A televisão de parlamentos de todo o mundo, em direto.",
  "examples": [
   "toca Oireachtas TV"
  ],

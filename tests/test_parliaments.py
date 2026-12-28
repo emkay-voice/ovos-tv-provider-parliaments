@@ -6,7 +6,7 @@ LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
 
 def test_the_channels():
     channels = ParliamentsProvider().channels("da-DK", "DK")
-    assert len(channels) == 9 and not any(fits(c) for c in channels)
+    assert len(channels) == 17 and not any(fits(c) for c in channels)
     assert channels[0].name == "Folketinget" and channels[0].listing == ("DK", "Folketinget")
     assert "irlands parlament" in channels[1].says and channels[1].listing == ("IE", "Oireachtas TV")
     assert ParliamentsProvider().channels("xx-XX", "DK")[0].says[-1] == "danish parliament"
@@ -24,4 +24,5 @@ def test_no_two_channels_have_the_same_name():
 
 def test_every_channel_has_its_conditions():
     assert all(c["terms"].startswith("https://") for c in read("channels.json"))
+    assert set(read("says.json")["da-DK"]) <= {c["id"] for c in read("channels.json")}
     assert sorted(ParliamentsProvider.terms) == LANGS == sorted(read("says.json"))
